@@ -1,0 +1,1 @@
+import{readdirSync as r,readFileSync as f,writeFileSync as w}from'node:fs';let i=r`/input`[0],a=(''+f('/input/'+i)).match(/.+/g)||[];a.sort((x,y)=>x.split`\t`[1].localeCompare(y.split`\t`[1],'en',{numeric:1}));w('/output/'+i.slice(0,-2)+'out',a.join`\n`+'\n')
